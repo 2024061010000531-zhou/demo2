@@ -11,7 +11,7 @@
     <title>Title</title>
 </head>
 <body>
- <a href="http://www.ecjtu.jx.cn/">go to ecjtu</a>
+ <a href="https://www.ecjtu.edu.cn/">go to ecjtu</a>
 <form>
     name:<input type="text" name="name"><br/>
     id :<input type="text" name="id"><br/>
